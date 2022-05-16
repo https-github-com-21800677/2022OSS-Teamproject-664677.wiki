@@ -15,7 +15,7 @@
  -- 상품 주문 추가/수정/조회 기능, 맛/이름으로 상품을 검색하는 기능
 
 ## 기능 설명
-### CRUD 기능 설명
+### CRUD 기능 설명(https://github.com/https-github-com-21800677/2022OSS-Teamproject-664677/wiki/CRUD-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EB%AA%85)
 ### 파일 관리 기능 설명
 ### 상품 검색 기능 설명
 ### 주문 관련 기능 설명
